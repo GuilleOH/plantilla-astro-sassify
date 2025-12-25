@@ -1,0 +1,62 @@
+---
+import Footer from '@components/Footer.astro';
+import Header from '@components/Header.astro';
+import HeroSection from '@components/HeroSection.astro';
+import { getLangFromParams, getStaticPathsForLocales, useTranslations } from '@i18n';
+import Layout from '@layouts/Layout.astro';
+import type { GetStaticPaths } from 'astro';
+
+export const getStaticPaths = getStaticPathsForLocales satisfies GetStaticPaths;
+
+const { locale } = Astro.params;
+const lang = getLangFromParams(locale);
+const t = useTranslations(lang);
+---
+
+<Layout title={`${t('termsPage.title')} - Sassify`}>
+  <Header lang={lang} />
+  <main>
+    <HeroSection
+      title={t('termsPage.title')}
+      highlightText={t('termsPage.highlightText')}
+      description={t('termsPage.description')}
+    />
+    
+    <section class="py-12 bg-white dark:bg-gray-800">
+      <div class="container-custom">
+        <div class="prose prose-lg dark:prose-invert max-w-4xl mx-auto">
+          <h2>{t('termsPage.sections.introduction.title')}</h2>
+          <p>{t('termsPage.sections.introduction.content')}</p>
+          
+          <h2>{t('termsPage.sections.definitions.title')}</h2>
+          <p>{t('termsPage.sections.definitions.content')}</p>
+          
+          <h2>{t('termsPage.sections.account.title')}</h2>
+          <p>{t('termsPage.sections.account.content')}</p>
+          
+          <h2>{t('termsPage.sections.responsibilities.title')}</h2>
+          <p>{t('termsPage.sections.responsibilities.content')}</p>
+          
+          <h2>{t('termsPage.sections.intellectual.title')}</h2>
+          <p>{t('termsPage.sections.intellectual.content')}</p>
+          
+          <h2>{t('termsPage.sections.privacy.title')}</h2>
+          <p>{t('termsPage.sections.privacy.content')}</p>
+          
+          <h2>{t('termsPage.sections.liability.title')}</h2>
+          <p>{t('termsPage.sections.liability.content')}</p>
+          
+          <h2>{t('termsPage.sections.changes.title')}</h2>
+          <p>{t('termsPage.sections.changes.content')}</p>
+          
+          <h2>{t('termsPage.sections.law.title')}</h2>
+          <p>{t('termsPage.sections.law.content')}</p>
+          
+          <h2>{t('termsPage.sections.contact.title')}</h2>
+          <p>{t('termsPage.sections.contact.content')}</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer lang={lang} />
+</Layout> 

@@ -1,0 +1,110 @@
+---
+import '../styles/global.css';
+import '../styles/transitions.css';
+import { ClientRouter } from 'astro:transitions';
+import { getLangFromUrl } from '@i18n';
+
+export interface Props {
+  title: string;
+  description?: string;
+  ogImage?: string;
+  canonicalURL?: string;
+}
+
+const { 
+  title, 
+  description = "Modern SaaS landing page template with responsive design and modular sections.",
+  ogImage = "/og-image.jpg",
+  canonicalURL
+} = Astro.props;
+
+// Detectar idioma actual
+const lang = getLangFromUrl(Astro.url);
+
+// Obtener la URL actual sin el idioma
+const currentPath = Astro.url.pathname.replace(/^\/(en|es)/, '') || '/';
+
+// Construir URLs alternativas
+const baseURL = Astro.site || 'https://tudominio.com'; // Cambia esto por tu dominio
+const esURL = new URL(currentPath === '/' ? '/' : currentPath, baseURL).href;
+const enURL = new URL(currentPath === '/' ? '/en/' : `/en${currentPath}`, baseURL).href;
+const canonicalUrl = canonicalURL || (lang === 'es' ? esURL : enURL);
+---
+
+<!doctype html>
+<html lang={lang} x-data="{ darkMode: localStorage.getItem('darkMode') === 'true' }" x-init="$watch('darkMode', val => localStorage.setItem('darkMode', val))" :class="{ 'dark': darkMode }">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    
+    <!-- SEO Meta Tags -->
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    
+    <!-- Hreflang Tags para SEO Internacional -->
+    <link rel="alternate" hreflang="es" href={esURL} />
+    <link rel="alternate" hreflang="en" href={enURL} />
+    <link rel="alternate" hreflang="x-default" href={esURL} />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL(ogImage, baseURL).href} />
+    <meta property="og:locale" content={lang === 'es' ? 'es_ES' : 'en_US'} />
+    <meta property="og:locale:alternate" content={lang === 'es' ? 'en_US' : 'es_ES'} />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content={canonicalUrl} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={new URL(ogImage, baseURL).href} />
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <ClientRouter />
+  </head>
+  <body class="antialiased bg-white dark:bg-secondary-950 text-secondary-900 dark:text-secondary-100 transition-colors duration-300">
+    <div id="page-wrapper" class="page-transition-wrapper">
+      <slot />
+    </div>
+    <script>
+      // Check for user preference
+      if (localStorage.getItem('darkMode') === null) {
+        // Check system preference
+        if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          localStorage.setItem('darkMode', 'true');
+          document.documentElement.classList.add('dark');
+        } else {
+          localStorage.setItem('darkMode', 'false');
+        }
+      }
+
+      // Handle page transitions
+      document.addEventListener('astro:page-load', () => {
+        // This runs on initial page load and after each navigation
+        const pageWrapper = document.getElementById('page-wrapper');
+        if (pageWrapper) {
+          pageWrapper.classList.add('page-loaded');
+        }
+      });
+
+      document.addEventListener('astro:before-swap', () => {
+        // This runs before the new page content is swapped in
+        const pageWrapper = document.getElementById('page-wrapper');
+        if (pageWrapper) {
+          pageWrapper.classList.remove('page-loaded');
+        }
+      });
+    </script>
+    <script src="../scripts/transitions.js"></script>
+  </body>
+</html>

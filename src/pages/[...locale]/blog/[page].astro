@@ -1,0 +1,178 @@
+---
+import Footer from '@components/Footer.astro';
+import Header from '@components/Header.astro';
+import HeroSection from '@components/HeroSection.astro';
+import { getLangFromParams, useTranslations } from '@i18n';
+import Layout from '@layouts/Layout.astro';
+import type { GetStaticPaths, Page } from 'astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const POSTS_PER_PAGE = 6;
+  
+  // Posts en español
+  const esPosts = await getCollection('blog', ({ id }) => !id.startsWith('en/'));
+  const sortedEsPosts = esPosts.sort((a: CollectionEntry<'blog'>, b: CollectionEntry<'blog'>) => 
+    new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
+  );
+  
+  // Posts en inglés
+  const enPosts = await getCollection('blog', ({ id }) => id.startsWith('en/'));
+  const sortedEnPosts = enPosts.sort((a: CollectionEntry<'blog'>, b: CollectionEntry<'blog'>) => 
+    new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
+  );
+  
+  // Generar páginas para español (sin prefijo)
+  const esPages = paginate(sortedEsPosts, {
+    params: { locale: undefined },
+    pageSize: POSTS_PER_PAGE
+  });
+  
+  // Generar páginas para inglés (con prefijo /en/)
+  const enPages = paginate(sortedEnPosts, {
+    params: { locale: 'en' },
+    pageSize: POSTS_PER_PAGE
+  });
+  
+  return [...esPages, ...enPages];
+}) satisfies GetStaticPaths;
+
+interface Props {
+  page: Page<CollectionEntry<'blog'>>;
+}
+
+const { page } = Astro.props;
+const { locale } = Astro.params;
+const lang = getLangFromParams(locale);
+const t = useTranslations(lang);
+
+const posts = page.data.map(post => ({
+  id: post.slug.replace('en/', ''), // Esto habría que hacerlo mas limpio
+  title: post.data.title,
+  description: post.data.description,
+  date: new Date(post.data.date).toLocaleDateString(lang === 'es' ? 'es-ES' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' }),
+  author: post.data.author,
+  authorRole: post.data.authorRole,
+  authorAvatar: post.data.authorAvatar,
+  tags: post.data.tags,
+  image: post.data.image
+}));
+
+const allPosts = await getCollection('blog', ({ id }) => 
+  lang === 'es' ? !id.startsWith('en/') : id.startsWith('en/')
+);
+const tags = [...new Set(allPosts.flatMap(post => post.data.tags))];
+const prefix = lang === 'en' ? '/en' : '';
+---
+
+<Layout title={`Blog - Página ${page.currentPage} - SaaSify`} description="Latest product updates, feature releases, and company news from SaaSify.">
+  <Header lang={lang} />
+  <main>
+    <HeroSection 
+      title={t('blogPage.hero.title')} 
+      highlightText={t('blogPage.hero.highlightText')}
+      description={t('blogPage.hero.description')}
+    />
+    
+    <!-- Category Filter -->
+    <div class="container-custom py-8">
+      <div class="flex flex-wrap gap-4 justify-center mb-12">
+        <a 
+          href={`${prefix}/blog/1`}
+          class="px-4 py-2 rounded-full bg-primary-600 text-white font-medium text-sm hover:bg-primary-700 transition-colors"
+        >
+          {t('blogPage.filters.allArticles')}
+        </a>
+        {tags.map((tag) => {
+          const tagSlug = tag.toLowerCase().replace(/\s+/g, '-');
+          return (
+            <a 
+              href={`${prefix}/blog/category/${tagSlug}/1`}
+              class="px-4 py-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-medium text-sm hover:bg-primary-700 hover:text-white transition-colors"
+            >
+              {tag}
+            </a>
+          );
+        })}
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {posts.map((post) => (
+          <div class="card border border-gray-200 dark:border-gray-700 overflow-hidden">
+            <a href={`${prefix}/blog/${post.id}`} class="block">
+              <img 
+                src={post.image.src} 
+                alt={post.title}
+                class="w-full h-48 object-cover"
+                loading="lazy"
+              />
+            </a>
+            <div class="p-6">
+              <div class="flex items-center mb-4">
+                <span class="text-sm font-medium text-primary-600 dark:text-primary-400">{post.tags.join(', ')}</span>
+                <span class="mx-2 text-gray-300 dark:text-gray-600">•</span>
+                <span class="text-sm text-gray-500 dark:text-gray-400">{post.date}</span>
+              </div>
+              <a href={`${prefix}/blog/${post.id}`} class="block mb-3">
+                <h2 class="text-xl font-semibold text-gray-900 dark:text-white hover:text-primary-600 dark:hover:text-primary-400 transition-colors">{post.title}</h2>
+              </a>
+              <p class="text-gray-600 dark:text-gray-300 mb-6">{post.description}</p>
+              <div class="flex items-center">
+                <img 
+                  src={post.authorAvatar} 
+                  alt={post.author} 
+                  class="w-10 h-10 rounded-full mr-3 object-cover"
+                  loading="lazy"
+                />
+                <div>
+                  <p class="font-medium text-gray-900 dark:text-white">{post.author}</p>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">{post.authorRole}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <!-- Pagination -->
+      <div class="mt-12 flex justify-center items-center gap-4">
+        {page.url.prev ? (
+          <a href={page.url.prev} class="btn-outline inline-flex items-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd" />
+            </svg>
+            {t('blogPage.pagination.previous')}
+          </a>
+        ) : (
+          <span class="btn-outline inline-flex items-center opacity-50 cursor-not-allowed">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd" />
+            </svg>
+            {t('blogPage.pagination.previous')}
+          </span>
+        )}
+
+        <span class="text-gray-600 dark:text-gray-400">
+          Página {page.currentPage} de {page.lastPage}
+        </span>
+
+        {page.url.next ? (
+          <a href={page.url.next} class="btn-outline inline-flex items-center">
+            {t('blogPage.pagination.next')}
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd" />
+            </svg>
+          </a>
+        ) : (
+          <span class="btn-outline inline-flex items-center opacity-50 cursor-not-allowed">
+            {t('blogPage.pagination.next')}
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd" />
+            </svg>
+          </span>
+        )}
+      </div>
+    </div>
+  </main>
+  <Footer lang={lang} />
+</Layout>

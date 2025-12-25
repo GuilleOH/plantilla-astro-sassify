@@ -1,0 +1,30 @@
+---
+import Footer from '@components/Footer.astro';
+import Header from '@components/Header.astro';
+import HeroSection from '@components/HeroSection.astro';
+import Newsletter from '@components/Newsletter.astro';
+import PricingCmp from '@components/Pricing.astro';
+import { getLangFromParams, getStaticPathsForLocales, useTranslations } from '@i18n';
+import Layout from '@layouts/Layout.astro';
+import type { GetStaticPaths } from 'astro';
+
+export const getStaticPaths = getStaticPathsForLocales satisfies GetStaticPaths;
+
+const { locale } = Astro.params;
+const lang = getLangFromParams(locale);
+const t = useTranslations(lang);
+---
+
+<Layout title={`${t('pricingPage.title')} - Sassify`}>
+  <Header lang={lang} />
+  <main>
+    <HeroSection 
+      title={t('pricingPage.title')}
+      highlightText={t('pricingPage.highlightText')}
+      description={t('pricingPage.description')}
+    />
+    <PricingCmp lang={lang} />
+    <Newsletter lang={lang} />
+  </main>
+  <Footer lang={lang} />
+</Layout>

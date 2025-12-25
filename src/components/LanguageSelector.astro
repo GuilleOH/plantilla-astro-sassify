@@ -1,0 +1,63 @@
+---
+import { languages } from '@i18n';
+
+const { currentLang = 'es' } = Astro.props;
+const currentPath = Astro.url.pathname;
+
+// Remove /en prefix for English, keep path for Spanish
+const pathWithoutLang = currentPath.startsWith('/en/') 
+  ? currentPath.replace(/^\/en/, '') || '/'
+  : currentPath;
+
+// Generate URLs for each language
+const languageOptions = Object.entries(languages).map(([lang, label]) => ({
+  lang,
+  label: lang.toUpperCase(),
+  // Spanish: use path without prefix, English: add /en prefix
+  href: lang === 'es' ? pathWithoutLang : `/en${pathWithoutLang}`
+}));
+
+const currentLanguage = languageOptions.find(opt => opt.lang === currentLang);
+---
+
+<div x-data="{ open: false }" class="relative">
+  <button 
+    @click="open = !open" 
+    @click.away="open = false"
+    class="flex items-center text-secondary-600 hover:text-primary-600 dark:text-secondary-300 dark:hover:text-primary-400 font-medium transition-colors"
+  >
+    {currentLanguage?.label}
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+    </svg>
+  </button>
+  
+  <div 
+    x-show="open" 
+    x-transition:enter="transition ease-out duration-200"
+    x-transition:enter-start="opacity-0 scale-95"
+    x-transition:enter-end="opacity-100 scale-100"
+    x-transition:leave="transition ease-in duration-150"
+    x-transition:leave-start="opacity-100 scale-100"
+    x-transition:leave-end="opacity-0 scale-95"
+    class="absolute left-0 mt-2 w-32 bg-white dark:bg-secondary-900 rounded-md shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-hidden z-50"
+    x-cloak
+  >
+    <div class="py-2">
+      {languageOptions.map((option) => (
+        <a 
+          href={option.href}
+          class:list={[
+            'block px-4 py-2 text-sm transition-colors',
+            currentLang === option.lang 
+              ? 'text-primary-600 dark:text-primary-400 bg-secondary-50 dark:bg-secondary-800 font-semibold'
+              : 'text-secondary-700 dark:text-secondary-300 hover:bg-secondary-100 dark:hover:bg-secondary-800'
+          ]}
+        >
+          {option.label}
+        </a>
+      ))}
+    </div>
+  </div>
+</div>
+

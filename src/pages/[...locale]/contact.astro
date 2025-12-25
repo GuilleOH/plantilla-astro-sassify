@@ -1,0 +1,27 @@
+---
+import ContactForm from '@components/Contact.astro';
+import Footer from '@components/Footer.astro';
+import Header from '@components/Header.astro';
+import HeroSection from '@components/HeroSection.astro';
+import { getLangFromParams, getStaticPathsForLocales, useTranslations } from '@i18n';
+import Layout from '@layouts/Layout.astro';
+import type { GetStaticPaths } from 'astro';
+
+export const getStaticPaths = getStaticPathsForLocales satisfies GetStaticPaths;
+
+const { locale } = Astro.params;
+const lang = getLangFromParams(locale);
+const t = useTranslations(lang);
+---
+
+<Layout title={`${t('contactPage.title')} - Sassify`}>
+  <Header lang={lang} />
+  <main>
+    <HeroSection
+      title={t('contactPage.title')}
+      description={t('contactPage.description')}
+    />
+    <ContactForm lang={lang} />
+  </main>
+  <Footer lang={lang} />
+</Layout> 

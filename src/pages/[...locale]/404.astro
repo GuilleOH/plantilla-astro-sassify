@@ -1,0 +1,37 @@
+---
+import Footer from '@components/Footer.astro';
+import Header from '@components/Header.astro';
+import { getLangFromParams, getStaticPathsForLocales, useTranslations } from '@i18n';
+import Layout from '@layouts/Layout.astro';
+import type { GetStaticPaths } from 'astro';
+
+export const getStaticPaths = getStaticPathsForLocales satisfies GetStaticPaths;
+
+const { locale } = Astro.params;
+const lang = getLangFromParams(locale);
+const t = useTranslations(lang);
+---
+
+<Layout title={`${t('notFound.title')} - Sassify`}>
+  <Header lang={lang} />
+  <main>
+    <section class="py-20 md:py-32">
+      <div class="container-custom text-center">
+        <h1 class="text-9xl font-bold text-primary-600 dark:text-primary-400 mb-8">404</h1>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">{t('notFound.heading')}</h2>
+        <p class="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
+          {t('notFound.description')}
+        </p>
+        <div class="flex justify-center gap-4 flex-wrap">
+          <a href="/" class="btn-primary">
+            {t('notFound.returnHome')}
+          </a>
+          <a href="/contact" class="btn-secondary">
+            {t('notFound.contactSupport')}
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer lang={lang} />
+</Layout> 

@@ -1,0 +1,76 @@
+---
+import Footer from '@components/Footer.astro';
+import Header from '@components/Header.astro';
+import HeroSection from '@components/HeroSection.astro';
+import { getLangFromParams, getStaticPathsForLocales, useTranslations } from '@i18n';
+import Layout from '@layouts/Layout.astro';
+import type { GetStaticPaths } from 'astro';
+
+export const getStaticPaths = getStaticPathsForLocales satisfies GetStaticPaths;
+
+const { locale } = Astro.params;
+const lang = getLangFromParams(locale);
+const t = useTranslations(lang);
+const prefix = lang === 'en' ? '/en' : '';
+---
+
+<Layout title={`${t('privacyPage.title')} - Sassify`}>
+  <Header lang={lang} />
+  <main>
+    <HeroSection
+      title={t('privacyPage.title')}
+      description={t('privacyPage.lastUpdated')}
+    />
+    
+    <section class="py-16">
+      <div class="container-custom">
+        <div class="max-w-3xl mx-auto prose dark:prose-invert prose-headings:font-display prose-headings:font-semibold prose-a:text-primary-600 dark:prose-a:text-primary-400 prose-img:rounded-lg">
+          <p class="lead">{t('privacyPage.intro')}</p>
+          
+          <h2>{t('privacyPage.sections.collect.title')}</h2>
+          
+          <h3>{t('privacyPage.sections.collect.personal.title')}</h3>
+          <p>{t('privacyPage.sections.collect.personal.content')}</p>
+          <ul>
+            {t('privacyPage.sections.collect.personal.items').map((item: string) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+          
+          <h3>{t('privacyPage.sections.collect.usage.title')}</h3>
+          <p>{t('privacyPage.sections.collect.usage.content')}</p>
+          
+          <h2>{t('privacyPage.sections.use.title')}</h2>
+          <p>{t('privacyPage.sections.use.content')}</p>
+          <ul>
+            {t('privacyPage.sections.use.items').map((item: string) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+          
+          <h2>{t('privacyPage.sections.cookies.title')}</h2>
+          <p>{t('privacyPage.sections.cookies.content1')}</p>
+          <p>{t('privacyPage.sections.cookies.content2')}</p>
+          
+          <h2>{t('privacyPage.sections.security.title')}</h2>
+          <p>{t('privacyPage.sections.security.content')}</p>
+          
+          <h2>{t('privacyPage.sections.thirdParty.title')}</h2>
+          <p>{t('privacyPage.sections.thirdParty.content')}</p>
+          
+          <h2>{t('privacyPage.sections.children.title')}</h2>
+          <p>{t('privacyPage.sections.children.content')}</p>
+          
+          <h2>{t('privacyPage.sections.policyChanges.title')}</h2>
+          <p>{t('privacyPage.sections.policyChanges.content')}</p>
+          
+          <h2>{t('privacyPage.sections.contactUs.title')}</h2>
+          <p>
+            {t('privacyPage.sections.contactUs.content')} <a href={`${prefix}/contact`}>{t('privacyPage.sections.contactUs.linkText')}</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer lang={lang} />
+</Layout> 

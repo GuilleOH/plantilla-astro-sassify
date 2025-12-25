@@ -1,0 +1,267 @@
+---
+import Footer from '@components/Footer.astro';
+import Header from '@components/Header.astro';
+import HeroSection from '@components/HeroSection.astro';
+import { getLangFromParams, getStaticPathsForLocales, useTranslations } from '@i18n';
+import Layout from '@layouts/Layout.astro';
+import type { GetStaticPaths } from 'astro';
+
+export const getStaticPaths = getStaticPathsForLocales satisfies GetStaticPaths;
+
+const { locale } = Astro.params;
+const lang = getLangFromParams(locale);
+const t = useTranslations(lang);
+const prefix = lang === 'en' ? '/en' : '';
+---
+
+<Layout title={`${t('faqsPage.title')} - Sassify`}>
+  <Header lang={lang} />
+  <main>
+    <HeroSection 
+      title={t('faqsPage.title')}
+      highlightText={t('faqsPage.highlightText')}
+      description={t('faqsPage.description')}
+    />
+    
+    <section class="py-16 bg-white dark:bg-gray-800">
+      <div class="container-custom">
+        <div class="max-w-4xl mx-auto">
+          <!-- FAQ Categories Navigation -->
+          <div class="flex flex-wrap justify-center gap-4 mb-12">
+            <a href="#general" class="px-4 py-2 rounded-full bg-primary-100 dark:bg-primary-900 text-primary-600 dark:text-primary-400 font-medium text-sm hover:bg-primary-200 dark:hover:bg-primary-800 transition-colors">
+              {t('faqsPage.categories.general')}
+            </a>
+            <a href="#pricing" class="px-4 py-2 rounded-full bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 font-medium text-sm hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+              {t('faqsPage.categories.pricing')}
+            </a>
+            <a href="#features" class="px-4 py-2 rounded-full bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 font-medium text-sm hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+              {t('faqsPage.categories.features')}
+            </a>
+            <a href="#security" class="px-4 py-2 rounded-full bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 font-medium text-sm hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+              {t('faqsPage.categories.security')}
+            </a>
+            <a href="#support" class="px-4 py-2 rounded-full bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 font-medium text-sm hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+              {t('faqsPage.categories.support')}
+            </a>
+          </div>
+          
+          <!-- General FAQs -->
+          <div id="general" class="mb-16">
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-8 flex items-center">
+              <span class="inline-block rounded-full bg-primary-100 dark:bg-primary-900 p-2 mr-3">
+                <svg class="w-6 h-6 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+              </span>
+              {t('faqsPage.general.title')}
+            </h2>
+            
+            <div class="space-y-6">
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.general.q1.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.general.q1.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.general.q2.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.general.q2.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.general.q3.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.general.q3.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.general.q4.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.general.q4.answer')}
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Pricing & Plans FAQs -->
+          <div id="pricing" class="mb-16">
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-8 flex items-center">
+              <span class="inline-block rounded-full bg-primary-100 dark:bg-primary-900 p-2 mr-3">
+                <svg class="w-6 h-6 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+              </span>
+              {t('faqsPage.pricing.title')}
+            </h2>
+            
+            <div class="space-y-6">
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.pricing.q1.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300" set:html={t('faqsPage.pricing.q1.answer').replace('pricing page', `<a href="${prefix}/pricing" class="text-primary-600 dark:text-primary-400 hover:underline">${lang === 'en' ? 'pricing page' : 'página de precios'}</a>`)}>
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.pricing.q2.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.pricing.q2.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.pricing.q3.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.pricing.q3.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.pricing.q4.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.pricing.q4.answer')}
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Features FAQs -->
+          <div id="features" class="mb-16">
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-8 flex items-center">
+              <span class="inline-block rounded-full bg-primary-100 dark:bg-primary-900 p-2 mr-3">
+                <svg class="w-6 h-6 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path>
+                </svg>
+              </span>
+              {t('faqsPage.features.title')}
+            </h2>
+            
+            <div class="space-y-6">
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.features.q1.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300" set:html={t('faqsPage.features.q1.answer').replace('features page', `<a href="${prefix}/features" class="text-primary-600 dark:text-primary-400 hover:underline">${lang === 'en' ? 'features page' : 'página de características'}</a>`)}>
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.features.q2.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300" set:html={t('faqsPage.features.q2.answer').replace('integrations page', `<a href="${prefix}/integrations" class="text-primary-600 dark:text-primary-400 hover:underline">${lang === 'en' ? 'integrations page' : 'página de integraciones'}</a>`)}>
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.features.q3.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.features.q3.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.features.q4.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300" set:html={t('faqsPage.features.q4.answer').replace('changelog', `<a href="${prefix}/changelog" class="text-primary-600 dark:text-primary-400 hover:underline">${lang === 'en' ? 'changelog' : 'registro de cambios'}</a>`)}>
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Security & Privacy FAQs -->
+          <div id="security" class="mb-16">
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-8 flex items-center">
+              <span class="inline-block rounded-full bg-primary-100 dark:bg-primary-900 p-2 mr-3">
+                <svg class="w-6 h-6 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                </svg>
+              </span>
+              {t('faqsPage.security.title')}
+            </h2>
+            
+            <div class="space-y-6">
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.security.q1.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.security.q1.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.security.q2.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.security.q2.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.security.q3.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.security.q3.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.security.q4.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.security.q4.answer')}
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Support FAQs -->
+          <div id="support" class="mb-16">
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-8 flex items-center">
+              <span class="inline-block rounded-full bg-primary-100 dark:bg-primary-900 p-2 mr-3">
+                <svg class="w-6 h-6 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                </svg>
+              </span>
+              {t('faqsPage.support.title')}
+            </h2>
+            
+            <div class="space-y-6">
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.support.q1.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.support.q1.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.support.q2.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.support.q2.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.support.q3.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.support.q3.answer')}
+                </p>
+              </div>
+              
+              <div class="card p-6 border border-gray-200 dark:border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{t('faqsPage.support.q4.question')}</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                  {t('faqsPage.support.q4.answer')}
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="text-center mt-16">
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-4">{t('faqsPage.cta.stillHaveQuestions')}</h3>
+            <p class="text-gray-600 dark:text-gray-300 mb-8">
+              {t('faqsPage.cta.ourTeam')}
+            </p>
+            <a href={`${prefix}/contact`} class="btn-primary">{t('faqsPage.cta.contactSupport')}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer lang={lang} />
+</Layout>
+

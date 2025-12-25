@@ -1,0 +1,874 @@
+{
+  "seo": {
+    "home": {
+      "title": "Sassify - Análisis avanzado para tu tierra",
+      "description": "Plataforma de análisis agrícola con tecnología de vanguardia. Optimiza tu producción con datos precisos y recomendaciones personalizadas."
+    }
+  },
+  "nav": {
+    "home": "Inicio",
+    "features": "Características",
+    "pricing": "Precios",
+    "company": "Empresa",
+    "contact": "Contacto",
+    "blog": "Blog",
+    "faq": "Preguntas frecuentes",
+    "changelog": "Registro de cambios",
+    "integrations": "Integraciones",
+    "caseStudy": "Casos de estudio",
+    "aboutUs": "Sobre nosotros",
+    "careers": "Carreras",
+    "reviews": "Reseñas",
+    "privacyPolicy": "Política de privacidad",
+    "termsOfService": "Términos de servicio",
+    "allPages": "Todas las páginas"
+  },
+  "hero": {
+    "title": "Plantilla definitiva de SaaS para tu negocio",
+    "subtitle": "Sassify es una plantilla moderna, responsive y con muchas características diseñada para ayudarte a crear un sitio web profesional y atractivo para tu negocio.",
+    "cta": "Comenzar ahora",
+    "nextGen": "Plantilla SaaS de",
+    "generation": "próxima generación",
+    "template": "para tu negocio",
+    "trustedBy": "CONFÍAN EN NOSOTROS",
+    "author": "Autor"
+  },
+  "features": {
+    "title": "Características",
+    "subtitle": "Todo lo que necesitas para gestionar tu tierra",
+    "badge": "Características Potentes",
+    "heading": "Todo lo que Necesitas para Tener Éxito",
+    "description": "Nuestra plataforma integral proporciona todas las herramientas que necesitas para gestionar, crecer y escalar tu negocio de manera eficiente.",
+    "cta": "Explorar Todas las Características",
+    "feature1": {
+      "title": "Panel Intuitivo",
+      "description": "Obtén una visión completa de tu negocio con nuestro panel fácil de usar que muestra todas las métricas críticas de un vistazo."
+    },
+    "feature2": {
+      "title": "Análisis Avanzado",
+      "description": "Toma decisiones basadas en datos con nuestras potentes herramientas de análisis que proporcionan información profunda sobre el rendimiento de tu negocio."
+    },
+    "feature3": {
+      "title": "Colaboración en Equipo",
+      "description": "Mejora la productividad con herramientas de colaboración en tiempo real que mantienen a tu equipo conectado y los proyectos en marcha."
+    },
+    "feature4": {
+      "title": "Flujos de Trabajo Automatizados",
+      "description": "Ahorra tiempo y reduce errores con automatización personalizable que optimiza tus procesos de negocio."
+    },
+    "feature5": {
+      "title": "Almacenamiento Seguro de Datos",
+      "description": "Mantén tu información sensible protegida con seguridad de nivel empresarial y funciones de cumplimiento."
+    },
+    "feature6": {
+      "title": "Accesibilidad Móvil",
+      "description": "Accede a tu espacio de trabajo desde cualquier lugar con diseño totalmente responsive optimizado para todos los dispositivos."
+    }
+  },
+  "testimonials": {
+    "title": "Testimonios",
+    "subtitle": "Lo que dicen nuestros clientes",
+    "badge": "Historias de Clientes",
+    "heading": "Lo que Dicen Nuestros Clientes",
+    "description": "No solo tomes nuestra palabra. Aquí está lo que nuestros clientes dicen sobre su experiencia con nuestra plataforma.",
+    "testimonial1": {
+      "content": "Esta plataforma ha transformado completamente la forma en que gestionamos nuestros proyectos. La interfaz intuitiva y las potentes características han aumentado la productividad de nuestro equipo en más del 40%.",
+      "author": "Sarah Johnson",
+      "position": "Gerente de Producto",
+      "company": "TechCorp"
+    },
+    "testimonial2": {
+      "content": "He probado muchas soluciones SaaS, pero esta destaca por su facilidad de uso y conjunto de características completo. El soporte al cliente también es excepcional.",
+      "author": "Michael Chen",
+      "position": "CTO",
+      "company": "Innovate Inc."
+    },
+    "testimonial3": {
+      "content": "Las capacidades de análisis por sí solas valen la inversión. Hemos obtenido información valiosa que nos ha ayudado a optimizar nuestras operaciones y reducir costos.",
+      "author": "Emily Rodriguez",
+      "position": "Directora de Operaciones",
+      "company": "Global Solutions"
+    },
+    "cta": {
+      "heading": "¿Listo para transformar tu negocio?",
+      "description": "Únete a miles de clientes satisfechos que han mejorado su flujo de trabajo con nuestra plataforma.",
+      "button": "Comenzar Hoy"
+    }
+  },
+  "newsletter": {
+    "title": "Mantente Actualizado",
+    "subtitle": "Suscríbete a nuestro boletín para recibir las últimas actualizaciones, consejos y ofertas exclusivas.",
+    "placeholder": "Introduce tu correo electrónico",
+    "button": "Suscribirse Ahora",
+    "success": {
+      "title": "¡Gracias por Suscribirte!",
+      "message": "Has sido añadido a nuestro boletín. Te mantendremos actualizado con las últimas noticias y ofertas."
+    },
+    "errors": {
+      "required": "Por favor, introduce tu correo electrónico",
+      "invalid": "Por favor, introduce un correo electrónico válido"
+    },
+    "legal": "Al suscribirte, aceptas nuestra {privacy} y {terms}.",
+    "privacyPolicy": "Política de Privacidad",
+    "termsOfService": "Términos de Servicio"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados",
+    "tagline": "Potenciando negocios con soluciones SaaS innovadoras que impulsan el crecimiento, la eficiencia y el éxito en la era digital.",
+    "sections": {
+      "home": "Inicio",
+      "product": "Producto",
+      "resources": "Recursos",
+      "company": "Empresa"
+    },
+    "links": {
+      "cookiePolicy": "Política de Cookies"
+    }
+  },
+  "common": {
+    "learnMore": "Saber más",
+    "getStarted": "Comenzar",
+    "contactUs": "Contáctanos",
+    "toggleDarkMode": "Alternar modo oscuro",
+    "toggleMenu": "Alternar menú",
+    "sendMessage": "Enviar Mensaje",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "message": "Mensaje",
+    "yourName": "Tu nombre",
+    "yourEmail": "Tu correo electrónico",
+    "yourMessage": "Tu mensaje"
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "description": "Estamos aquí para ayudarte con cualquier pregunta que puedas tener sobre nuestros servicios.",
+    "badge": "Ponte en Contacto",
+    "heading": "Nos Encantaría Saber de Ti",
+    "subtitle": "¿Tienes preguntas sobre nuestra plataforma o necesitas ayuda para empezar? Nuestro equipo está aquí para asistirte en cada paso del camino.",
+    "emailUs": "Envíanos un Email",
+    "callUs": "Llámanos",
+    "visitUs": "Visítanos",
+    "followUs": "Síguenos",
+    "sendUsMessage": "Envíanos un Mensaje",
+    "messageSent": "¡Mensaje Enviado!",
+    "thankYou": "Gracias por contactarnos. Te responderemos lo antes posible.",
+    "email": "email@hotmail.com",
+    "phone": "+34 123 456 789",
+    "address": "Calle Principal 123, Madrid, España",
+    "errors": {
+      "nameRequired": "Por favor, introduce tu nombre",
+      "emailRequired": "Por favor, introduce tu correo electrónico",
+      "emailInvalid": "Por favor, introduce un correo electrónico válido",
+      "messageRequired": "Por favor, introduce tu mensaje"
+    }
+  },
+  "pricing": {
+    "title": "Precios Simples y Transparentes",
+    "description": "Elige el plan que mejor se adapte a tu negocio. Todos los planes incluyen una prueba gratuita de 14 días sin tarjeta de crédito.",
+    "badge": "Planes de Precios",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "price": "29",
+        "description": "Perfecto para equipos pequeños y startups",
+        "cta": "Iniciar Prueba Gratuita",
+        "features": [
+          "Hasta 5 miembros del equipo",
+          "10GB de almacenamiento",
+          "Análisis básicos",
+          "Soporte por email 24/7",
+          "Acceso a API"
+        ]
+      },
+      "professional": {
+        "name": "Profesional",
+        "price": "79",
+        "description": "Ideal para empresas en crecimiento",
+        "cta": "Iniciar Prueba Gratuita",
+        "popular": "Más Popular",
+        "features": [
+          "Hasta 20 miembros del equipo",
+          "50GB de almacenamiento",
+          "Análisis avanzados",
+          "Soporte prioritario",
+          "Acceso a API",
+          "Integraciones personalizadas",
+          "Herramientas de colaboración en equipo"
+        ]
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "price": "199",
+        "description": "Para grandes organizaciones con necesidades complejas",
+        "cta": "Contactar Ventas",
+        "features": [
+          "Miembros ilimitados del equipo",
+          "500GB de almacenamiento",
+          "Análisis empresariales",
+          "Gerente de cuenta dedicado",
+          "Acceso a API",
+          "Integraciones personalizadas",
+          "Herramientas de colaboración en equipo",
+          "Características de seguridad avanzadas",
+          "Marca personalizada"
+        ]
+      }
+    },
+    "perMonth": "/mes",
+    "customPlan": "¿Necesitas un plan personalizado para tus necesidades específicas?",
+    "contactSales": "Contacta a nuestro equipo de ventas"
+  },
+  "pricingPage": {
+    "title": "Precios Simples y Transparentes",
+    "highlightText": "Precios",
+    "description": "Elige el plan que mejor se adapte a tu negocio. Todos los planes incluyen una prueba gratuita de 14 días sin necesidad de tarjeta de crédito."
+  },
+  "faqs": {
+    "title": "Preguntas Frecuentes",
+    "description": "Encuentra respuestas a preguntas comunes sobre nuestros servicios.",
+    "badge": "Preguntas",
+    "stillQuestions": "¿Todavía tienes preguntas?",
+    "contactSupport": "Contactar Soporte",
+    "contactText": "Nuestro equipo está aquí para ayudarte. Contáctanos y te responderemos lo antes posible."
+  },
+  "company": {
+    "title": "Acerca de Sassify",
+    "highlightText": "Sassify",
+    "description": "Estamos en una misión para empoderar a las empresas con soluciones SaaS innovadoras.",
+    "ourStory": {
+      "badge": "Nuestra Historia",
+      "title": "De Startup a Líder de la Industria",
+      "paragraph1": "Fundada en 2015, Sassify comenzó con una idea simple: hacer que las herramientas SaaS potentes sean accesibles para empresas de todos los tamaños. Lo que comenzó como un pequeño equipo de tres desarrolladores apasionados se ha convertido en una empresa global que sirve a miles de clientes en todo el mundo.",
+      "paragraph2": "Nuestro viaje no siempre ha sido fácil, pero nuestro compromiso con la innovación, la calidad y el éxito del cliente se ha mantenido inquebrantable. Hoy, estamos orgullosos de ser reconocidos como líderes en la industria SaaS, ayudando a las empresas a transformar sus operaciones y lograr resultados notables.",
+      "paragraph3": "A medida que continuamos creciendo, seguimos dedicados a nuestra misión principal: empoderar a las empresas con las herramientas que necesitan para tener éxito en la era digital.",
+      "imageAlt": "Equipo de Sassify"
+    },
+    "values": {
+      "badge": "Nuestros Valores",
+      "title": "Lo Que Defendemos",
+      "description": "Nuestros valores guían todo lo que hacemos, desde cómo construimos nuestros productos hasta cómo interactuamos con nuestros clientes y entre nosotros.",
+      "trust": {
+        "title": "Confianza y Transparencia",
+        "description": "Creemos en construir confianza a través de la transparencia. Somos abiertos sobre nuestros procesos, precios y políticas, y siempre nos esforzamos por hacer lo correcto para nuestros clientes."
+      },
+      "innovation": {
+        "title": "Innovación y Excelencia",
+        "description": "Estamos constantemente empujando los límites de lo que es posible, buscando nuevas formas de resolver problemas complejos y entregar valor excepcional a nuestros clientes."
+      },
+      "success": {
+        "title": "Éxito del Cliente",
+        "description": "El éxito de nuestros clientes es nuestro éxito. Estamos comprometidos a proporcionar el soporte, los recursos y las herramientas que nuestros clientes necesitan para alcanzar sus objetivos."
+      }
+    },
+    "leadership": {
+      "badge": "Equipo de Liderazgo",
+      "title": "Conoce a Nuestros Líderes",
+      "description": "Nuestro equipo diverso de líderes aporta décadas de experiencia y una pasión compartida por la innovación.",
+      "team": [
+        {
+          "name": "Michael Chen",
+          "role": "CEO y Cofundador",
+          "bio": "Con más de 15 años de experiencia en la industria tecnológica, Michael lidera nuestra empresa con visión y pasión."
+        },
+        {
+          "name": "Sarah Johnson",
+          "role": "CTO y Cofundadora",
+          "bio": "La experiencia técnica y el pensamiento innovador de Sarah impulsan el desarrollo de nuestros productos y la estrategia tecnológica."
+        },
+        {
+          "name": "David Rodriguez",
+          "role": "COO",
+          "bio": "David asegura que nuestras operaciones funcionen de manera fluida y eficiente, permitiéndonos entregar valor excepcional a nuestros clientes."
+        }
+      ]
+    },
+    "joinTeam": {
+      "title": "Únete a Nuestro Equipo",
+      "description": "Siempre estamos buscando personas talentosas que compartan nuestra pasión por la innovación y la excelencia. Consulta nuestras vacantes actuales y únete a nosotros en nuestra misión.",
+      "cta": "Ver Posiciones Abiertas"
+    }
+  },
+  "contactPage": {
+    "title": "Contáctanos",
+    "description": "Estamos aquí para ayudarte con cualquier pregunta que puedas tener sobre nuestros servicios."
+  },
+  "termsPage": {
+    "title": "Términos y Condiciones",
+    "highlightText": "Términos",
+    "description": "Por favor, lee estos términos y condiciones cuidadosamente antes de usar nuestro servicio.",
+    "sections": {
+      "introduction": {
+        "title": "1. Introducción",
+        "content": "Bienvenido a Sassify. Estos Términos y Condiciones rigen tu uso de nuestro sitio web y servicios. Al acceder o usar nuestros servicios, aceptas estar sujeto a estos Términos."
+      },
+      "definitions": {
+        "title": "2. Definiciones",
+        "content": "\"Servicio\" se refiere a la plataforma Sassify y todos los servicios relacionados. \"Usuario\" se refiere a cualquier individuo o entidad que accede o usa nuestro Servicio. \"Contenido\" se refiere a toda la información y materiales disponibles en nuestro Servicio."
+      },
+      "account": {
+        "title": "3. Registro de Cuenta",
+        "content": "Para usar ciertas características de nuestro Servicio, es posible que debas registrarte para obtener una cuenta. Aceptas proporcionar información precisa y completa durante el proceso de registro y actualizar dicha información para mantenerla precisa y actualizada."
+      },
+      "responsibilities": {
+        "title": "4. Responsabilidades del Usuario",
+        "content": "Eres responsable de mantener la confidencialidad de las credenciales de tu cuenta y de todas las actividades que ocurran bajo tu cuenta. Aceptas notificarnos inmediatamente de cualquier uso no autorizado de tu cuenta."
+      },
+      "intellectual": {
+        "title": "5. Propiedad Intelectual",
+        "content": "Todo el contenido, características y funcionalidad de nuestro Servicio son propiedad de Sassify y están protegidos por las leyes internacionales de derechos de autor, marcas registradas, patentes, secretos comerciales y otras leyes de propiedad intelectual."
+      },
+      "privacy": {
+        "title": "6. Política de Privacidad",
+        "content": "Tu uso de nuestro Servicio también está regido por nuestra Política de Privacidad, que se incorpora por referencia en estos Términos y Condiciones."
+      },
+      "liability": {
+        "title": "7. Limitación de Responsabilidad",
+        "content": "En ningún caso Sassify será responsable de ningún daño indirecto, incidental, especial, consecuente o punitivo, incluidos, entre otros, la pérdida de beneficios, datos, uso, fondo de comercio u otras pérdidas intangibles."
+      },
+      "changes": {
+        "title": "8. Cambios en los Términos",
+        "content": "Nos reservamos el derecho de modificar estos Términos en cualquier momento. Proporcionaremos aviso de cualquier cambio material publicando los nuevos Términos en nuestro sitio web. Tu uso continuado del Servicio después de dichas modificaciones constituirá tu reconocimiento de los Términos modificados."
+      },
+      "law": {
+        "title": "9. Ley Aplicable",
+        "content": "Estos Términos se regirán e interpretarán de acuerdo con las leyes de [Tu Jurisdicción], sin tener en cuenta sus disposiciones sobre conflictos de leyes."
+      },
+      "contact": {
+        "title": "10. Contáctanos",
+        "content": "Si tienes alguna pregunta sobre estos Términos, contáctanos en email@hotmail.com."
+      }
+    }
+  },
+  "privacyPage": {
+    "title": "Política de Privacidad",
+    "lastUpdated": "Última actualización: 1 de junio de 2023",
+    "intro": "En Sassify, tomamos tu privacidad en serio. Esta Política de Privacidad explica cómo recopilamos, usamos, divulgamos y protegemos tu información cuando visitas nuestro sitio web o usas nuestro servicio.",
+    "sections": {
+      "collect": {
+        "title": "Información que Recopilamos",
+        "personal": {
+          "title": "Datos Personales",
+          "content": "Podemos recopilar información de identificación personal de diversas formas, incluyendo, pero no limitado a, cuando visitas nuestro sitio, te registras en el sitio, realizas un pedido, te suscribes al boletín, respondes a una encuesta, llenas un formulario y en conexión con otras actividades, servicios, características o recursos que ponemos a disposición en nuestro Sitio. Se te puede solicitar, según corresponda:",
+          "items": ["Nombre", "Dirección de correo electrónico", "Dirección postal", "Número de teléfono", "Información de tarjeta de crédito", "Información de la empresa"]
+        },
+        "usage": {
+          "title": "Datos de Uso",
+          "content": "También podemos recopilar información sobre cómo se accede y utiliza el Servicio. Estos Datos de Uso pueden incluir información como la dirección de Protocolo de Internet de tu computadora (por ejemplo, dirección IP), tipo de navegador, versión del navegador, las páginas de nuestro Servicio que visitas, la hora y fecha de tu visita, el tiempo que pasas en esas páginas, identificadores únicos de dispositivo y otros datos de diagnóstico."
+        }
+      },
+      "use": {
+        "title": "Cómo Usamos Tu Información",
+        "content": "Usamos la información que recopilamos de varias formas, incluyendo para:",
+        "items": [
+          "Proporcionar, operar y mantener nuestro sitio web y servicios",
+          "Mejorar, personalizar y expandir nuestro sitio web y servicios",
+          "Entender y analizar cómo usas nuestro sitio web y servicios",
+          "Desarrollar nuevos productos, servicios, características y funcionalidad",
+          "Comunicarnos contigo, ya sea directamente o a través de uno de nuestros socios, incluyendo para servicio al cliente, para proporcionarte actualizaciones y otra información relacionada con el sitio web, y con fines de marketing y promoción",
+          "Enviarte correos electrónicos",
+          "Encontrar y prevenir fraudes"
+        ]
+      },
+      "cookies": {
+        "title": "Cookies",
+        "content1": "Usamos cookies y tecnologías de seguimiento similares para rastrear la actividad en nuestro Servicio y mantener cierta información. Las cookies son archivos con una pequeña cantidad de datos que pueden incluir un identificador único anónimo. Las cookies se envían a tu navegador desde un sitio web y se almacenan en tu dispositivo.",
+        "content2": "Puedes instruir a tu navegador para que rechace todas las cookies o para que indique cuándo se envía una cookie. Sin embargo, si no aceptas cookies, es posible que no puedas usar algunas partes de nuestro Servicio."
+      },
+      "security": {
+        "title": "Seguridad de los Datos",
+        "content": "La seguridad de tus datos es importante para nosotros, pero recuerda que ningún método de transmisión por Internet o método de almacenamiento electrónico es 100% seguro. Si bien nos esforzamos por usar medios comercialmente aceptables para proteger tus Datos Personales, no podemos garantizar su seguridad absoluta."
+      },
+      "thirdParty": {
+        "title": "Servicios de Terceros",
+        "content": "Podemos emplear empresas e individuos de terceros para facilitar nuestro Servicio, para proporcionar el Servicio en nuestro nombre, para realizar servicios relacionados con el Servicio o para ayudarnos a analizar cómo se utiliza nuestro Servicio. Estos terceros tienen acceso a tus Datos Personales solo para realizar estas tareas en nuestro nombre y están obligados a no divulgarlos ni usarlos para ningún otro propósito."
+      },
+      "children": {
+        "title": "Privacidad de los Niños",
+        "content": "Nuestro Servicio no se dirige a personas menores de 18 años (\"Niños\"). No recopilamos a sabiendas información de identificación personal de personas menores de 18 años. Si eres padre o tutor y sabes que tu hijo nos ha proporcionado Datos Personales, contáctanos. Si nos damos cuenta de que hemos recopilado Datos Personales de niños sin verificación del consentimiento de los padres, tomamos medidas para eliminar esa información de nuestros servidores."
+      },
+      "policyChanges": {
+        "title": "Cambios a Esta Política de Privacidad",
+        "content": "Podemos actualizar nuestra Política de Privacidad de vez en cuando. Te notificaremos de cualquier cambio publicando la nueva Política de Privacidad en esta página y actualizando la fecha de \"Última actualización\" en la parte superior de esta Política de Privacidad. Se te aconseja revisar esta Política de Privacidad periódicamente para cualquier cambio. Los cambios a esta Política de Privacidad son efectivos cuando se publican en esta página."
+      },
+      "contactUs": {
+        "title": "Contáctanos",
+        "content": "Si tienes alguna pregunta sobre esta Política de Privacidad, por favor",
+        "linkText": "contáctanos"
+      }
+    }
+  },
+  "featuresPage": {
+    "title": "Características de Vanguardia",
+    "highlightText": "Características",
+    "description": "Explora nuestras características innovadoras con demostraciones interactivas y efectos visuales impresionantes.",
+    "cards": {
+      "3d": {
+        "title": "Transformaciones 3D",
+        "description": "Experimenta efectos 3D impresionantes con nuestras transformaciones CSS avanzadas.",
+        "backTitle": "Cómo Funciona",
+        "backDescription": "Nuestras transformaciones 3D usan las propiedades de perspectiva y transformación CSS para crear experiencias inmersivas.",
+        "features": [
+          "Propiedad CSS perspective",
+          "Transform-style: preserve-3d",
+          "Control de visibilidad de cara trasera"
+        ]
+      },
+      "parallax": {
+        "title": "Desplazamiento Parallax",
+        "description": "Crea profundidad e inmersión con efectos de desplazamiento parallax de múltiples capas.",
+        "scrollText": "Desplázate para ver el efecto"
+      },
+      "particles": {
+        "title": "Efectos de Partículas",
+        "description": "Animaciones de partículas dinámicas que responden a las interacciones del usuario.",
+        "tapText": "Toca o pasa el mouse para activar"
+      }
+    },
+    "interactiveDemo": {
+      "badge": "Demo Interactiva",
+      "title": "Experimenta Nuestra Tecnología",
+      "description": "Prueba nuestra demo interactiva para ver cómo nuestras características pueden transformar tu experiencia digital.",
+      "activateDemo": "Activar Demo",
+      "deactivateDemo": "Desactivar Demo",
+      "tapOrDrag": "Toca o arrastra en cualquier lugar de esta área para crear efectos visuales"
+    },
+    "comparison": {
+      "badge": "Comparación",
+      "title": "Cómo Nos Comparamos",
+      "description": "Mira cómo nuestras características se comparan con la competencia con nuestro gráfico de comparación interactivo.",
+      "feature": "Característica",
+      "basic": "Básico",
+      "premium": "Premium",
+      "competitors": "Competidores",
+      "limited": "Limitado",
+      "advanced": "Avanzado",
+      "multiLayer": "Multi-capa",
+      "interactive": "Interactivo",
+      "static": "Estático",
+      "moderate": "Moderado",
+      "performanceOptimization": "Optimización de Rendimiento"
+    },
+    "cta": {
+      "title": "¿Listo para Experimentar el Futuro?",
+      "description": "Únete a miles de clientes satisfechos que han transformado su presencia digital con nuestras características de vanguardia.",
+      "getStarted": "Comenzar Ahora",
+      "scheduleDemo": "Programar una Demo"
+    }
+  },
+  "notFound": {
+    "title": "Página No Encontrada",
+    "heading": "Página No Encontrada",
+    "description": "La página que estás buscando pudo haber sido eliminada, cambió de nombre o está temporalmente no disponible.",
+    "returnHome": "Volver al Inicio",
+    "contactSupport": "Contactar Soporte"
+  },
+  "faqsPage": {
+    "title": "Preguntas Frecuentes",
+    "highlightText": "Preguntas",
+    "description": "Encuentra respuestas a preguntas comunes sobre Sassify y nuestros servicios.",
+    "categories": {
+      "general": "General",
+      "pricing": "Precios y Planes",
+      "features": "Características",
+      "security": "Seguridad y Privacidad",
+      "support": "Soporte"
+    },
+    "general": {
+      "title": "Preguntas Generales",
+      "q1": {
+        "question": "¿Qué es Sassify?",
+        "answer": "Sassify es una plataforma SaaS integral diseñada para ayudar a empresas a optimizar sus operaciones, mejorar el compromiso con el cliente e impulsar el crecimiento. Nuestra suite de herramientas incluye análisis, automatización, gestión de relaciones con el cliente y más, todo integrado en una plataforma única y fácil de usar."
+      },
+      "q2": {
+        "question": "¿Cómo puede Sassify ayudar a mi negocio?",
+        "answer": "Sassify ayuda a empresas de todos los tamaños proporcionando herramientas potentes que automatizan tareas repetitivas, brindan información procesable a través de análisis avanzados, mejoran el compromiso con el cliente y optimizan los flujos de trabajo. Nuestros clientes típicamente ven mejoras significativas en eficiencia, satisfacción del cliente y crecimiento de ingresos después de implementar Sassify."
+      },
+      "q3": {
+        "question": "¿Es Sassify adecuado para mi industria?",
+        "answer": "¡Sí! Sassify está diseñado para ser flexible y adaptable a diversas industrias. Tenemos clientes en comercio electrónico, salud, finanzas, educación, tecnología y muchos otros sectores. Nuestra plataforma puede personalizarse para satisfacer las necesidades específicas de su industria y negocio."
+      },
+      "q4": {
+        "question": "¿Cuánto tiempo lleva comenzar con Sassify?",
+        "answer": "La mayoría de los clientes pueden comenzar a funcionar con Sassify en solo unos días. Nuestro proceso de incorporación está diseñado para ser fluido y eficiente, con soporte dedicado para ayudarte en cada paso del camino. Para implementaciones más complejas o clientes empresariales, ofrecemos planes de incorporación personalizados para garantizar un despliegue exitoso."
+      }
+    },
+    "pricing": {
+      "title": "Precios y Planes",
+      "q1": {
+        "question": "¿Cuánto cuesta Sassify?",
+        "answer": "Sassify ofrece varios niveles de precios para acomodar empresas de diferentes tamaños y necesidades. Nuestros planes comienzan en $29/mes para el plan Básico, $79/mes para el plan Profesional y $199/mes para el plan Empresarial. También ofrecemos precios personalizados para grandes organizaciones con requisitos específicos. Visita nuestra página de precios para información detallada."
+      },
+      "q2": {
+        "question": "¿Ofrecen una prueba gratuita?",
+        "answer": "Sí, ofrecemos una prueba gratuita de 14 días para todos nuestros planes. No se requiere tarjeta de crédito para comenzar tu prueba, y tendrás acceso completo a todas las características incluidas en tu plan seleccionado. Esto te permite evaluar exhaustivamente Sassify antes de comprometerte."
+      },
+      "q3": {
+        "question": "¿Puedo cambiar mi plan más tarde?",
+        "answer": "¡Absolutamente! Puedes actualizar, reducir o cancelar tu plan en cualquier momento. Si actualizas, los cambios tendrán efecto inmediatamente. Si reduces, los cambios tendrán efecto al comienzo de tu próximo ciclo de facturación. Creemos en la flexibilidad y queremos asegurarnos de que siempre estés en el plan que mejor se adapte a tus necesidades."
+      },
+      "q4": {
+        "question": "¿Ofrecen descuentos para suscripciones anuales?",
+        "answer": "Sí, ofrecemos un descuento del 20% para clientes que eligen facturación anual. Esto no solo te ahorra dinero, sino que también simplifica tu contabilidad con solo un pago por año."
+      }
+    },
+    "features": {
+      "title": "Características",
+      "q1": {
+        "question": "¿Cuáles son las características clave de Sassify?",
+        "answer": "Sassify ofrece una amplia gama de características, incluyendo análisis e informes avanzados, automatización de flujos de trabajo, gestión de relaciones con el cliente, gestión de proyectos, herramientas de colaboración en equipo, integraciones con servicios populares de terceros y paneles personalizables. Cada plan incluye diferentes conjuntos de características, así que asegúrate de consultar nuestra página de características para información detallada."
+      },
+      "q2": {
+        "question": "¿Puedo integrar Sassify con otras herramientas que ya estoy usando?",
+        "answer": "Sí, Sassify ofrece integración perfecta con muchas herramientas y servicios populares, incluyendo Slack, Google Workspace, Microsoft 365, Salesforce, HubSpot, Zapier y muchos más. También proporcionamos una API robusta que permite integraciones personalizadas con tus sistemas existentes. Consulta nuestra página de integraciones para una lista completa."
+      },
+      "q3": {
+        "question": "¿Es Sassify compatible con dispositivos móviles?",
+        "answer": "¡Absolutamente! Sassify es totalmente responsive y funciona perfectamente en ordenadores de escritorio, tabletas y dispositivos móviles. También ofrecemos aplicaciones móviles dedicadas para iOS y Android, permitiéndote mantenerte productivo en movimiento."
+      },
+      "q4": {
+        "question": "¿Con qué frecuencia lanzan nuevas características?",
+        "answer": "Estamos mejorando constantemente Sassify y típicamente lanzamos nuevas características y actualizaciones cada 2-4 semanas. Priorizamos nuestra hoja de ruta de desarrollo basándose en comentarios de clientes y tendencias de la industria para asegurarnos de que siempre estamos entregando valor. Puedes mantenerte actualizado sobre nuestros últimos lanzamientos consultando nuestro registro de cambios."
+      }
+    },
+    "security": {
+      "title": "Seguridad y Privacidad",
+      "q1": {
+        "question": "¿Qué tan seguros están mis datos con Sassify?",
+        "answer": "La seguridad es nuestra máxima prioridad. Sassify emplea medidas de seguridad líderes en la industria, incluyendo cifrado de extremo a extremo, auditorías de seguridad regulares, autenticación multifactor y cumplimiento con estándares de seguridad internacionales. Todos los datos se almacenan en centros de datos conformes con SOC 2 con copias de seguridad redundantes para garantizar la integridad y disponibilidad de los datos."
+      },
+      "q2": {
+        "question": "¿Es Sassify conforme con GDPR?",
+        "answer": "Sí, Sassify cumple completamente con GDPR. Hemos implementado medidas integrales de protección de datos para garantizar el cumplimiento con el Reglamento General de Protección de Datos (GDPR) y otras regulaciones de privacidad. Proporcionamos acuerdos de procesamiento de datos (DPA) para nuestros clientes y garantizamos que todas las actividades de procesamiento de datos sean transparentes y legales."
+      },
+      "q3": {
+        "question": "¿Quién es el propietario de los datos que almaceno en Sassify?",
+        "answer": "Tú conservas la propiedad completa de todos los datos que almacenas en Sassify. No reclamamos ningún derecho sobre tus datos y nunca los venderemos ni compartiremos con terceros sin tu consentimiento explícito. Puedes exportar o eliminar tus datos en cualquier momento."
+      },
+      "q4": {
+        "question": "¿Qué sucede con mis datos si cancelo mi suscripción?",
+        "answer": "Si cancelas tu suscripción, tendrás 30 días para exportar tus datos antes de que se eliminen permanentemente de nuestros sistemas. Proporcionamos herramientas de exportación fáciles de usar para ayudarte a transferir tus datos a otra plataforma si es necesario."
+      }
+    },
+    "support": {
+      "title": "Soporte",
+      "q1": {
+        "question": "¿Qué tipo de soporte ofrece Sassify?",
+        "answer": "Ofrecemos múltiples canales de soporte para asegurarnos de que obtengas la ayuda que necesitas cuando la necesitas. Todos los planes incluyen soporte por correo electrónico con un tiempo de respuesta de 24 horas. Los planes Profesional y Empresarial también incluyen soporte por chat en vivo durante el horario comercial, y los planes Empresariales incluyen soporte telefónico dedicado y un gerente de cuenta designado."
+      },
+      "q2": {
+        "question": "¿Ofrecen capacitación y asistencia de incorporación?",
+        "answer": "Sí, proporcionamos asistencia de incorporación integral para todos los clientes. Los planes Profesional y Empresarial incluyen sesiones de incorporación personalizadas con nuestro equipo de éxito del cliente. También ofrecemos una rica biblioteca de documentación, tutoriales en video y seminarios web para ayudarte a aprovechar al máximo Sassify."
+      },
+      "q3": {
+        "question": "¿Existe un foro comunitario para usuarios de Sassify?",
+        "answer": "Sí, tenemos un foro comunitario activo donde los usuarios pueden compartir consejos, hacer preguntas y conectarse con otros usuarios de Sassify. Nuestro equipo también participa en el foro para brindar orientación y recopilar comentarios. Es un gran recurso para aprender mejores prácticas y mantenerse actualizado con las últimas características."
+      },
+      "q4": {
+        "question": "¿Cómo puedo solicitar una nueva característica?",
+        "answer": "¡Damos la bienvenida a solicitudes de características y valoramos tu opinión! Puedes enviar solicitudes de características a través de nuestro portal de clientes, foro comunitario o contactando a nuestro equipo de soporte. Revisamos y priorizamos regularmente las solicitudes de características basadas en la demanda de los clientes y la alineación estratégica."
+      }
+    },
+    "cta": {
+      "stillHaveQuestions": "¿Aún tienes preguntas?",
+      "ourTeam": "Nuestro equipo está aquí para ayudar. Contáctanos y te responderemos lo antes posible.",
+      "contactSupport": "Contactar Soporte"
+    }
+  },
+  "reviewsPage": {
+    "title": "Reseñas de Clientes",
+    "highlightText": "Reseñas",
+    "description": "Descubre lo que nuestros clientes dicen sobre su experiencia con Sassify.",
+    "reviews": {
+      "review1": {
+        "name": "Sarah Johnson",
+        "position": "Directora de Marketing",
+        "text": "Sassify ha transformado completamente la forma en que gestionamos nuestras campañas de marketing. La interfaz intuitiva y los análisis potentes nos han ayudado a aumentar nuestras tasas de conversión en un 35% en solo tres meses.",
+        "date": "12 de junio, 2023"
+      },
+      "review2": {
+        "name": "David Chen",
+        "position": "CTO, TechStart",
+        "text": "Las capacidades de integración API de Sassify son insuperables. Pudimos conectar todas nuestras herramientas existentes sin problemas, ahorrándonos incontables horas de desarrollo. Su equipo de soporte también es increíblemente receptivo.",
+        "date": "3 de mayo, 2023"
+      },
+      "review3": {
+        "name": "Emily Rodriguez",
+        "position": "Gerente de Producto",
+        "text": "Lo que más me gusta de Sassify es cómo crece con nuestro negocio. Comenzamos con el plan básico y a medida que nuestras necesidades se expandieron, la plataforma escaló perfectamente con nosotros. El proceso de incorporación fue fluido y la curva de aprendizaje mínima.",
+        "date": "18 de abril, 2023"
+      }
+    },
+    "cta": "Comparte Tu Experiencia"
+  },
+  "changelogPage": {
+    "title": "Registro de Cambios del Producto",
+    "highlightText": "Changelog",
+    "description": "Mantente al día con todas las últimas actualizaciones, mejoras y correcciones de Sassify.",
+    "versions": {
+      "v250": {
+        "version": "v2.5.0",
+        "date": "15 de julio, 2023",
+        "title": "Rediseño Mayor del Dashboard",
+        "newFeatures": {
+          "title": "Nuevas Funcionalidades",
+          "items": [
+            "Dashboard completamente rediseñado con visualización de datos mejorada",
+            "Agregados widgets personalizables para experiencia de dashboard personalizada",
+            "Nuevo soporte de modo oscuro en todos los componentes del dashboard",
+            "Introducidas funciones de colaboración en tiempo real para espacios de trabajo en equipo"
+          ]
+        },
+        "improvements": {
+          "title": "Mejoras",
+          "items": [
+            "Mejorados los tiempos de carga en un 40% en todas las páginas del dashboard",
+            "Mejorada la capacidad de respuesta móvil para mejor experiencia en todos los dispositivos",
+            "Actualizada la documentación de API con más ejemplos y casos de uso"
+          ]
+        },
+        "bugFixes": {
+          "title": "Corrección de Errores",
+          "items": [
+            "Corregido problema con funcionalidad de exportación de datos en navegadores Firefox",
+            "Resueltos problemas de actualización de token de autenticación para sesiones largas",
+            "Corregidos problemas de diseño en el módulo de informes en pantallas pequeñas"
+          ]
+        }
+      },
+      "v242": {
+        "version": "v2.4.2",
+        "date": "28 de junio, 2023",
+        "title": "Actualizaciones de Rendimiento y Seguridad",
+        "improvements": {
+          "title": "Mejoras",
+          "items": [
+            "Seguridad mejorada con políticas de contraseña mejoradas y opciones de 2FA",
+            "Optimizadas las consultas de base de datos para generación de informes más rápida",
+            "Actualizadas las dependencias de terceros a las últimas versiones"
+          ]
+        },
+        "bugFixes": {
+          "title": "Corrección de Errores",
+          "items": [
+            "Corregida vulnerabilidad de seguridad crítica en el flujo de autenticación de usuarios",
+            "Resuelto problema con exportaciones CSV que contenían datos incompletos",
+            "Corregidos problemas de renderizado de UI en navegadores Safari"
+          ]
+        }
+      },
+      "v240": {
+        "version": "v2.4.0",
+        "date": "10 de junio, 2023",
+        "title": "Expansión de Analíticas",
+        "newFeatures": {
+          "title": "Nuevas Funcionalidades",
+          "items": [
+            "Agregado módulo de analíticas avanzadas con insights predictivos",
+            "Introducido constructor de informes personalizados con interfaz de arrastrar y soltar",
+            "Nuevas opciones de visualización de datos incluyendo mapas de calor y gráficos de embudo"
+          ]
+        },
+        "improvements": {
+          "title": "Mejoras",
+          "items": [
+            "Expandidas las capacidades de API con nuevos endpoints para datos de analíticas",
+            "Mejoradas las opciones de exportación de datos con informes programados"
+          ]
+        }
+      }
+    },
+    "viewOlder": "Ver Actualizaciones Anteriores"
+  },
+  "integrationsPage": {
+    "title": "Integraciones y API",
+    "highlightText": "Integraciones",
+    "description": "Conecta Sassify con tus herramientas y servicios favoritos para optimizar tu flujo de trabajo.",
+    "sectionTitle": "Conecta con Tus Herramientas Favoritas",
+    "sectionDescription": "Sassify se integra con más de 50 herramientas y servicios populares para ayudarte a crear flujos de trabajo fluidos y maximizar la productividad.",
+    "categories": {
+      "all": "Todas las Integraciones",
+      "crm": "CRM y Ventas",
+      "marketing": "Marketing",
+      "productivity": "Productividad",
+      "communication": "Comunicación",
+      "developer": "Herramientas de Desarrollo"
+    },
+    "integrations": {
+      "slack": {
+        "name": "Slack",
+        "description": "Recibe notificaciones y actualizaciones directamente en tus canales de Slack. Comparte informes y colabora con tu equipo."
+      },
+      "google": {
+        "name": "Google Workspace",
+        "description": "Sincroniza con Google Calendar, importa datos desde Google Sheets y exporta informes a Google Drive."
+      },
+      "salesforce": {
+        "name": "Salesforce",
+        "description": "Integra con Salesforce para sincronizar datos de clientes, rastrear oportunidades y optimizar tu proceso de ventas."
+      },
+      "github": {
+        "name": "GitHub",
+        "description": "Conecta tus repositorios de GitHub para rastrear problemas, pull requests y cambios de código dentro de Sassify."
+      },
+      "figma": {
+        "name": "Figma",
+        "description": "Conecta Sassify con Figma para sincronizar diseños y colaborar con tu equipo."
+      },
+      "jira": {
+        "name": "Jira",
+        "description": "Sincroniza tus problemas y proyectos de Jira con Sassify para mantener alineados a tus equipos de desarrollo y negocio."
+      }
+    },
+    "learnMore": "Aprende Más",
+    "viewAll": "Ver Todas las Integraciones",
+    "api": {
+      "badge": "API para Desarrolladores",
+      "title": "Construye Integraciones Personalizadas",
+      "description": "Nuestra API completa te permite construir integraciones personalizadas y extender la funcionalidad de Sassify para satisfacer tus necesidades específicas. Con documentación detallada y soporte para desarrolladores, puedes crear conexiones fluidas entre Sassify y tus herramientas internas.",
+      "features": {
+        "feature1": "API RESTful con endpoints completos",
+        "feature2": "Autenticación segura con OAuth 2.0",
+        "feature3": "Webhooks para notificaciones de eventos en tiempo real",
+        "feature4": "SDKs para lenguajes de programación populares"
+      },
+      "documentation": "Documentación API",
+      "portal": "Portal de Desarrolladores"
+    }
+  },
+  "caseStudyPage": {
+    "title": "Casos de Estudio",
+    "highlightText": "Casos",
+    "description": "Descubre cómo nuestros clientes están logrando el éxito con Sassify.",
+    "caseStudy1": {
+      "category": "E-commerce",
+      "title": "Cómo ShopWave Aumentó las Conversiones en un 45%",
+      "description": "ShopWave, una plataforma líder de e-commerce, luchaba con el abandono de carritos y bajas tasas de conversión. Descubre cómo usaron Sassify para transformar su experiencia de cliente y lograr resultados notables.",
+      "metrics": {
+        "metric1": "45% de Aumento en Conversiones",
+        "metric2": "30% de Reducción en Abandono de Carritos",
+        "metric3": "2.5x ROI"
+      },
+      "cta": "Leer Caso de Estudio Completo"
+    },
+    "caseStudy2": {
+      "category": "SaaS",
+      "title": "El Viaje de TechNova a 10,000 Usuarios Activos",
+      "description": "TechNova, una startup que ofrece análisis impulsados por IA, necesitaba escalar su infraestructura mientras mantenía el rendimiento. Descubre cómo Sassify les ayudó a crecer de 1,000 a 10,000 usuarios activos sin aumentar su equipo de ingeniería.",
+      "metrics": {
+        "metric1": "10x Crecimiento de Usuarios",
+        "metric2": "40% de Reducción de Costos",
+        "metric3": "99.9% de Disponibilidad"
+      },
+      "cta": "Leer Caso de Estudio Completo"
+    },
+    "caseStudy3": {
+      "category": "Salud",
+      "title": "La Transformación Digital de MediConnect",
+      "description": "MediConnect, una red de proveedores de salud, necesitaba modernizar su sistema de gestión de pacientes. Descubre cómo Sassify les ayudó a hacer la transición de sistemas heredados a una plataforma digital moderna, segura y conforme.",
+      "metrics": {
+        "metric1": "60% de Mejora en Eficiencia",
+        "metric2": "Cumplimiento HIPAA",
+        "metric3": "Implementación en 3 Meses"
+      },
+      "cta": "Leer Caso de Estudio Completo"
+    },
+    "ctaSection": {
+      "title": "¿Listo para lograr resultados similares?",
+      "description": "Únete a cientos de empresas que están transformando sus negocios con Sassify. Nuestro equipo está listo para ayudarte a tener éxito.",
+      "contactSales": "Contactar Ventas",
+      "viewPricing": "Ver Precios"
+    }
+  },
+  "careerPage": {
+    "title": "Únete a Nuestro Equipo",
+    "highlightText": "Equipo",
+    "description": "Buscamos personas talentosas para ayudarnos a construir el futuro del SaaS.",
+    "whyWorkWithUs": "¿Por Qué Trabajar Con Nosotros?",
+    "benefits": {
+      "benefit1": {
+        "title": "Entorno de Trabajo Flexible",
+        "description": "Trabaja desde cualquier lugar del mundo. Creemos en los resultados, no en las horas frente al escritorio."
+      },
+      "benefit2": {
+        "title": "Tecnología de Vanguardia",
+        "description": "Trabaja con las últimas tecnologías y herramientas para resolver problemas desafiantes."
+      },
+      "benefit3": {
+        "title": "Equipo Diverso e Inclusivo",
+        "description": "Únete a un equipo global con diversos orígenes, perspectivas y experiencias."
+      },
+      "benefit4": {
+        "title": "Beneficios Competitivos",
+        "description": "Disfruta de salario competitivo, beneficios de salud, opciones de acciones y oportunidades de desarrollo profesional."
+      }
+    },
+    "openPositions": "Posiciones Abiertas",
+    "jobs": {
+      "job1": {
+        "title": "Desarrollador Frontend Senior",
+        "location": "Remoto",
+        "description": "Buscamos un desarrollador frontend experimentado para ayudarnos a construir interfaces de usuario hermosas, responsivas y accesibles para nuestra plataforma SaaS.",
+        "skills": {
+          "skill1": "React",
+          "skill2": "TypeScript",
+          "skill3": "Tailwind CSS",
+          "skill4": "5+ Años de Experiencia"
+        },
+        "cta": "Aplicar Ahora"
+      },
+      "job2": {
+        "title": "Ingeniero Backend",
+        "location": "Remoto",
+        "description": "Únete a nuestro equipo backend para construir APIs y servicios escalables, confiables y seguros que impulsan nuestra plataforma SaaS.",
+        "skills": {
+          "skill1": "Node.js",
+          "skill2": "PostgreSQL",
+          "skill3": "AWS",
+          "skill4": "3+ Años de Experiencia"
+        },
+        "cta": "Aplicar Ahora"
+      },
+      "job3": {
+        "title": "Diseñador de Producto",
+        "location": "Remoto",
+        "description": "Buscamos un diseñador de producto talentoso para crear experiencias de usuario intuitivas y agradables para nuestros clientes.",
+        "skills": {
+          "skill1": "UI/UX",
+          "skill2": "Figma",
+          "skill3": "Investigación de Usuarios",
+          "skill4": "4+ Años de Experiencia"
+        },
+        "cta": "Aplicar Ahora"
+      }
+    },
+    "noPositionSection": {
+      "title": "¿No ves una posición que se ajuste a tus habilidades?",
+      "description": "Siempre estamos buscando personas talentosas para unirse a nuestro equipo. Envíanos tu currículum y lo mantendremos archivado para futuras oportunidades.",
+      "cta": "Contáctanos"
+    }
+  },
+  "blogPage": {
+    "hero": {
+      "title": "Últimas Actualizaciones y Noticias",
+      "highlightText": "Actualizaciones",
+      "description": "Mantente al día con nuestras últimas actualizaciones de productos, lanzamientos de funciones y noticias de la empresa."
+    },
+    "filters": {
+      "allArticles": "Todos los artículos"
+    },
+    "cta": "Cargar más artículos",
+    "post": {
+      "backToBlog": "Volver al Blog",
+      "tableOfContents": "Tabla de contenidos",
+      "shareArticle": "Comparte este artículo"
+    },
+    "pagination": {
+      "previous": "Anteriores",
+      "next": "Siguientes",
+      "page": "Página",
+      "of": "de"
+    },
+    "categoryTitle": "Categoría",
+    "categoryDescription": "Explorando artículos sobre"
+  }
+}

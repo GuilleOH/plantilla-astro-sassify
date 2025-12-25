@@ -1,0 +1,189 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+   --color-primary-50: #edf7f3;
+  --color-primary-100: #d8f0e6;
+  --color-primary-200: #b2e3d0;
+  --color-primary-300: #8dd5ba;
+  --color-primary-400: #6bbfa7;
+  --color-primary-500: #6BA292; /* base Muted Emerald */
+  --color-primary-600: #558471;
+  --color-primary-700: #426957;
+  --color-primary-800: #314b46;
+  --color-primary-900: #1f302f;
+  --color-primary-950: #0f1817;
+
+  --color-secondary-50: #f0f5f6;
+  --color-secondary-100: #dce9eb;
+  --color-secondary-200: #b8d6dc;
+  --color-secondary-300: #94c2cd;
+  --color-secondary-400: #6daab9;
+  --color-secondary-500: #557C91; /* base Soft Petroleum */
+  --color-secondary-600: #456773;
+  --color-secondary-700: #354856;
+  --color-secondary-800: #24333a;
+  --color-secondary-900: #121a1f;
+  --color-secondary-950: #0a0e12;
+
+  --color-accent-50: #fff8f0;
+  --color-accent-100: #fff1e0;
+  --color-accent-200: #ffe3c0;
+  --color-accent-300: #ffd4a1;
+  --color-accent-400: #ffc37a;
+  --color-accent-500: #F2C57C; /* base Pastel Golden */
+  --color-accent-600: #e6b069;
+  --color-accent-700: #d19b55;
+  --color-accent-800: #b58341;
+  --color-accent-900: #8f672f;
+  --color-accent-950: #5d401b;
+
+  --color-warning-50: #f8f3ef;
+  --color-warning-100: #f1e5dc;
+  --color-warning-200: #e5cdb8;
+  --color-warning-300: #dab197;
+  --color-warning-400: #c79774;
+  --color-warning-500: #A17A5D; /* base Warm Brown */
+  --color-warning-600: #8c634b;
+  --color-warning-700: #714c39;
+  --color-warning-800: #553628;
+  --color-warning-900: #392317;
+  --color-warning-950: #1f120c;
+
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-display: Lexend, system-ui, sans-serif;
+
+  --animate-fade-in: fadeIn 0.5s ease-in-out;
+  --animate-slide-up: slideUp 0.5s ease-in-out;
+  --animate-slide-down: slideDown 0.5s ease-in-out;
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+  @keyframes slideUp {
+    0% {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes slideDown {
+    0% {
+      transform: translateY(-20px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+}
+
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center px-6 py-3 rounded-lg font-medium transition-all duration-300 focus:outline-hidden;
+}
+
+@utility btn-primary {
+  @apply btn bg-accent-400 hover:bg-accent-500 text-black shadow-md hover:shadow-lg;
+}
+
+@utility btn-secondary {
+  @apply btn bg-primary-600 hover:bg-primary-700 text-white shadow-md hover:shadow-lg;
+}
+
+@utility btn-accent {
+  @apply btn bg-accent-500 hover:bg-accent-600 text-black shadow-md hover:shadow-lg;
+}
+
+@utility btn-outline {
+  @apply btn border-2 border-secondary-300 dark:border-secondary-700 hover:bg-secondary-100 dark:hover:bg-secondary-800 text-secondary-900 dark:text-secondary-100;
+}
+
+@utility container-custom {
+  @apply container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+}
+
+@utility section {
+  @apply py-16 md:py-24;
+}
+
+@utility card {
+  @apply bg-white dark:bg-secondary-900 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden border border-secondary-200 dark:border-secondary-800;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl font-bold;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl font-semibold;
+  }
+  
+  h4 {
+    @apply text-xl md:text-2xl font-semibold;
+  }
+  
+  p {
+    @apply text-base md:text-lg leading-relaxed;
+  }
+}
+
+/* Animations */
+.fade-in {
+  @apply animate-fade-in;
+}
+
+.slide-up {
+  @apply animate-slide-up;
+}
+
+.slide-down {
+  @apply animate-slide-down;
+}
+
+/* Accessibility */
+.sr-only {
+  @apply absolute w-px h-px p-0 -m-px overflow-hidden whitespace-nowrap border-0;
+}
+
+/* Focus styles for keyboard navigation */
+:focus-visible {
+  @apply outline-hidden ring-2 ring-primary-500 dark:ring-primary-400;
+}

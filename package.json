@@ -1,0 +1,29 @@
+{
+  "name": "ejemplo2",
+  "description": "A template for creating a SaaS landing page with Astro and Tailwind CSS",
+  "author": "Larry Xue",
+  "license": "MIT",
+  "homepage": "https://astro-sassify.larryxue.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/larry-xue/astro-sassify-template.git"
+  },
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro build && astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/alpinejs": "^0.4.9",
+    "@tailwindcss/vite": "^4.1.17",
+    "alpinejs": "^3.15.1",
+    "astro": "^5.15.4",
+    "tailwindcss": "^4.1.17"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.19"
+  }
+}
